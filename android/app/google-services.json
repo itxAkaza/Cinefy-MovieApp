@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "780394369446",
+    "project_id": "cinefy-b2407",
+    "storage_bucket": "cinefy-b2407.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780394369446:android:6700e3a914994a244b7f67",
+        "android_client_info": {
+          "package_name": "com.example.cinefy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9BD3dSu7SO4cMcfZ6x7pC-JXijega0e4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:780394369446:android:dfc7a26426832be04b7f67",
+        "android_client_info": {
+          "package_name": "com.example.cinefyy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9BD3dSu7SO4cMcfZ6x7pC-JXijega0e4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
